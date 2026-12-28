@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://kalcos.com.mx/</loc>
+    <loc>https://kalcos.net/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kalcos.com.mx/privacidad</loc>
+    <loc>https://kalcos.net/privacidad</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://kalcos.com.mx/terminos</loc>
+    <loc>https://kalcos.net/terminos</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://kalcos.com.mx/cookies</loc>
+    <loc>https://kalcos.net/cookies</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
